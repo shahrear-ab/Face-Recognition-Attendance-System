@@ -1,0 +1,125 @@
+# ============================================
+# Python Virtual Environment
+# ============================================
+.venv/
+venv/
+ENV/
+env/
+.env/
+pythonenv*
+
+# ============================================
+# Python Cache & Build Files
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ============================================
+# Face Recognition Generated Files
+# ============================================
+face_model.yml
+labels.pickle
+face_encodings.pickle
+Attendance.csv
+capture_*.jpg
+capture_*.png
+saved_frames/
+
+# ============================================
+# Training Images (Keep folder, not images)
+# ============================================
+Training_images/*.jpg
+Training_images/*.png
+Training_images/*.jpeg
+Training_images/*.webp
+!Training_images/.gitkeep
+
+# ============================================
+# PlatformIO / ESP32-CAM
+# ============================================
+ESP32CAM_FaceRecognition/.pio/
+ESP32CAM_FaceRecognition/.pio-build/
+ESP32CAM_FaceRecognition/.pioenvs/
+ESP32CAM_FaceRecognition/.piolibdeps/
+ESP32CAM_FaceRecognition/.vscode/.browse.c_cpp.db*
+ESP32CAM_FaceRecognition/.vscode/c_cpp_properties.json
+ESP32CAM_FaceRecognition/.vscode/launch.json
+
+# PlatformIO compiled files
+*.d
+*.o
+*.elf
+*.bin
+*.map
+*.a
+*.dSYM/
+*.lst
+*.s
+
+# ============================================
+# WiFi Credentials (SECURITY - IMPORTANT!)
+# ============================================
+ESP32CAM_FaceRecognition/src/wifi_secrets.h
+*_secrets.h
+*_credentials.h
+*_password.h
+
+# ============================================
+# IDE / Editor Files
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.workspace
+*.code-workspace
+*.iml
+
+# ============================================
+# OS Generated Files
+# ============================================
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.directory
+.trash-*
+
+# ============================================
+# Logs & Databases
+# ============================================
+*.log
+*.sqlite
+*.db
+
+# ============================================
+# Temporary Files
+# ============================================
+*.tmp
+*.temp
+*.bak
+*.backup
